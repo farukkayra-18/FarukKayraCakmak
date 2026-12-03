@@ -1,0 +1,5 @@
+Yazilim gelistirme sureci sabir ve duzenli pratik gerektirir. Bir proje uzerinde calisirken temiz kod yazmak cok onemlidir! Peki temiz kod neden bu kadar degerlidir? Cunku yazilim sadece bilgisayarlar icin degil, insanlar icin de yazilir.
+
+Bu kalem dosyasi, kalem analizi projesini test etmek icin hazirlanmistir. Program; toplam kelime sayisini, cumle sayisini ve ortalama kelime uzunlugunu hesaplar. Ayrica bir kelime kalem icinde kac kez geciyor diye arar ve istenirse o kelimeyi baska bir kelime ile degistirir.
+
+Yazilim alaninda ilerlemek isteyen ogrenciler bol bol proje yapmalidir. Kucuk bir proje bile yazilimcilar icin buyuk deneyim kazandirir!

@@ -1,0 +1,11 @@
+Toplam Kelime Sayisi: 92
+Toplam Cumle Sayisi: 9
+Ortalama Kelime Uzunlugu: 5.94565
+En Sik Kullanilan Kelime: icin (4 kez)
+Metin Analizi Suresi: 0.444466 ms
+Aranan Kelime: metin
+Eslesme Sayisi: 3
+Arama Suresi: 0.073171 ms
+Yeni Kelime: kalem
+Degistirilen Kelime Sayisi: 3
+Degistirme Suresi: 0.019261 ms
