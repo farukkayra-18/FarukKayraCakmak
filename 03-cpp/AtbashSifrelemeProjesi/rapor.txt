@@ -1,0 +1,7 @@
+Atbash Şifreleme ve Çözme Raporu
+---------------------------------
+Giriş Dosyasi: metin.txt
+Şifreli Dosya: sifreli_metin.txt
+Çözülen Dosya: cozulmus_metin.txt
+Şifreleme Süresi: 0.000519104 saniye
+Çözme Süresi: 0.000484782 saniye

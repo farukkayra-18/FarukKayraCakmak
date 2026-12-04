@@ -1,0 +1,4 @@
+Merhaba Dünya! Bugün hava oldukça güzel, değil mi?
+Türkçe karakter testi: Çağıl, ılık öğle güneşinde şemsiyesini üşümeden açtı.
+Büyük-küçük harf kontrolü: Pijamalı hasta yağız şoföre çabucak güvendi.
+İŞLEM NO: 2026-04 | Durum: %100 Başarılı (Atbash Şifreleme).
