@@ -1,0 +1,49 @@
+#include <iostream>
+using namespace std;
+
+class Employee {
+private:
+    string name;
+    int salary;
+    int id;
+
+public:
+    // 1. Constructor: 3 parametre alan yapıcı metot
+    Employee(string name, int salary, int id) {
+        this->name = name;
+        this->salary = salary;
+        this->id = id;
+    }
+
+    // 2. Constructor: 2 parametre alan yapıcı metot (Overloading)
+    Employee(string name, int salary) {
+        this->name = name;
+        this->salary = salary;
+        this->id = 0;
+    }
+
+    // 3. Constructor: Parametre almayan varsayılan yapıcı metot (Overloading)
+    Employee() {
+        this->name = "Bilgi Yok";
+        this->salary = 0;
+        this->id = 0;
+    }
+
+    void showInfos() {
+        cout << "İsim: " << this->name << endl;
+        cout << "Maaş: " << this->salary << endl;
+        cout << "Id: " << this->id << endl;
+    }
+};
+
+int main() {
+    Employee employee1("Mustafa Murat", 3000, 12);
+    Employee employee2("Oğuz", 4000);
+    Employee employee3;
+
+    employee1.showInfos();
+    employee2.showInfos();
+    employee3.showInfos();
+
+    return 0;
+}

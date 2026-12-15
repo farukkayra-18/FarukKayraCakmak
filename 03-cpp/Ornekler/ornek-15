@@ -1,0 +1,50 @@
+#include <iostream>
+using namespace std;
+
+struct Employee {
+    int id;
+    string name;
+    string department;
+};
+
+void show(Employee* employee) {
+    employee->id = 30;
+    cout << "Id: " << employee->id << endl;
+    cout << "İsim: " << employee->name << endl;
+    cout << "Departman: " << employee->department << endl;
+}
+
+void showEmployee(Employee employee) {
+    employee.id = 30;
+    cout << "Id: " << employee.id << endl;
+    cout << "İsim: " << employee.name << endl;
+    cout << "Departman: " << employee.department << endl;
+}
+
+int main() {
+    string array[] = {"Mustafa", "Murat", "Coşkun"};
+    string *ptr = array;
+
+    cout << "--- 1. Örnek Çıktısı ---" << endl;
+    cout << ptr + 1 << endl;     
+    cout << *(ptr + 1) << endl;  
+    cout << ptr << endl;         
+
+    Employee employee1;
+    employee1.id = 12;
+    employee1.name = "Mustafa Murat";
+    employee1.department = "Bilişim";
+
+    cout << "\n--- 2. Örnek Çıktısı ---" << endl;
+    cout << employee1.name << endl;
+
+    Employee employee2 = {12, "Mustafa Murat Coşkun", "Bilişim"};
+
+    cout << "\n--- 3. Örnek Çıktısı ---" << endl;
+    // showEmployee(employee2); // Kopya gönderir, employee2.id 12 kalır
+    show(&employee2);           // Adres gönderir, employee2.id kalıcı olarak 30 olur
+
+    cout << "Güncel Id: " << employee2.id << endl;
+
+    return 0;
+}

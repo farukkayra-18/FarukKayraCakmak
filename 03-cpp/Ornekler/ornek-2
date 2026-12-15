@@ -1,0 +1,30 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    /*
+    int sayi1 = 10;
+    int sayi2 = 4;
+
+    cout << "Sayi1 + Sayi2 : " << sayi1 + sayi2 << endl;
+    cout << "Sayi1 - Sayi2 : " << sayi1 - sayi2 << endl;
+    cout << "Sayi1 * Sayi2 : " << sayi1 * sayi2 << endl;
+    cout << "Sayi1 / Sayi2 : " << sayi1 / float(sayi2) << endl;
+
+    return 0;
+    */
+    int a = 5;
+
+    cout << "a'nın değeri :" << a << endl;
+
+    //a =  a + 2;
+    //a += 1;
+    //a++;
+    //a++;
+
+    a--;
+
+    cout << "a'nın yeni değeri : " << a << endl;
+
+    return 0;
+}
