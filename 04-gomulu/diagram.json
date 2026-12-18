@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "author": "Uri Shaked",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-breadboard-half", "id": "bb1", "top": -214.2, "left": 108.4, "attrs": {} },
+    {
+      "type": "board-st-nucleo-c031c6",
+      "id": "nucleo",
+      "top": -37.71,
+      "left": -264.45,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-lcd2004",
+      "id": "lcd1",
+      "top": 54.4,
+      "left": 140,
+      "attrs": { "pins": "i2c" }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "pot1",
+      "top": 386.1,
+      "left": 39.4,
+      "rotate": 180,
+      "attrs": {}
+    },
+    { "type": "wokwi-servo", "id": "servo1", "top": 295.6, "left": 211.2, "attrs": {} },
+    { "type": "wokwi-logic-analyzer", "id": "logic1", "top": 326.75, "left": -201.6, "attrs": {} }
+  ],
+  "connections": [
+    [ "$serialMonitor:TX", "nucleo:PA3", "", [] ],
+    [ "$serialMonitor:RX", "nucleo:PA2", "", [] ],
+    [ "lcd1:SCL", "nucleo:D8", "green", [ "h-19.2", "v57.9", "h-134.4", "v-0.14" ] ],
+    [ "nucleo:D2", "lcd1:SDA", "orange", [ "v4.94", "h49.92", "v-139.2", "h67.2", "v-0.2" ] ],
+    [ "lcd1:GND", "bb1:1b.h", "black", [ "h-67.2", "v-163.2" ] ],
+    [ "nucleo:GND.9", "bb1:1b.g", "black", [ "h107.52", "v-201.46" ] ],
+    [ "pot1:GND", "bb1:1b.i", "black", [ "v0" ] ],
+    [ "servo1:GND", "bb1:1b.j", "black", [ "h-86.4", "v-393.6" ] ],
+    [ "nucleo:5V.1", "bb1:1t.b", "red", [ "h-43.73", "v-316.66" ] ],
+    [ "logic1:GND", "nucleo:GND.3", "black", [ "h-86.4", "v-240.14" ] ],
+    [ "lcd1:VCC", "bb1:1t.c", "red", [ "h-105.6", "v-239.9" ] ],
+    [ "pot1:VCC", "bb1:1t.d", "red", [ "v-19.2", "h-18.4", "v-508.8" ] ],
+    [ "servo1:V+", "bb1:1t.e", "red", [ "h-134.4", "v-470.3" ] ],
+    [ "servo1:PWM", "nucleo:D9", "green", [ "v0.2", "h-153.6", "v-192.14" ] ],
+    [ "pot1:SIG", "nucleo:A0", "orange", [ "v0" ] ],
+    [ "logic1:D0", "nucleo:D0", "green", [ "v-76.94" ] ],
+    [ "logic1:D1", "nucleo:D1", "gold", [ "h-9.6", "v-96.44" ] ]
+  ],
+  "dependencies": {}
+}
